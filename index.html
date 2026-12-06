@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Husam Sokar">
+<title>Husam Sokar</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap">
+<style>
+  :root {
+    --bg: #f5f6f0;
+    --fg: #1f2a22;
+    --muted: #6f7d72;
+    --accent: #2e6b42;
+    --rule: #d9ded5;
+    --serif: "Newsreader", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #151a16; --fg: #e4e9e2; --muted: #8e9b90; --accent: #8cc79a; --rule: #2a332c; color-scheme: dark;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--serif);
+    font-size: 19px;
+    line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap {
+    max-width: 36rem;
+    margin: 0 auto;
+    padding-block: clamp(3.5rem, 12vh, 8rem) 5rem;
+  }
+  a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  h1 {
+    font-size: 1.6rem;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin: 0 0 1.5rem;
+    line-height: 1.25;
+  }
+  .formerly {
+    font-weight: 400;
+    font-style: italic;
+    color: var(--muted);
+    font-size: 1.15rem;
+    white-space: nowrap;
+  }
+  p { margin: 0 0 1.15rem; }
+  p:last-child { margin-bottom: 0; }
+  strong { font-weight: 600; }
+  .nm {
+    all: unset;
+    font: inherit;
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    text-decoration-color: var(--muted);
+    text-underline-offset: 0.2em;
+    text-decoration-thickness: 1px;
+  }
+  .nm:hover, .nm.open { color: var(--accent); text-decoration-color: var(--accent); }
+  .note {
+    display: none;
+    color: var(--muted);
+    padding-left: 1.1rem;
+    border-left: 1px solid var(--rule);
+    margin: -0.4rem 0 1.4rem;
+  }
+  .note.name { margin-top: -0.7rem; margin-bottom: 1.6rem; }
+  .note.open { display: block; }
+  .note p { margin: 0 0 0.5rem; }
+  .note p:last-child { margin: 0; }
+  .wv { margin-top: 1.8rem; }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.75rem;
+    margin-top: 2rem;
+  }
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--fg);
+    text-decoration: none;
+    padding-block: 0.25rem;
+  }
+  .links svg {
+    width: 1.05em;
+    height: 1.05em;
+    flex: none;
+    color: var(--muted);
+    transition: color 150ms ease;
+  }
+  .links span {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.22em;
+    text-decoration-color: var(--rule);
+    transition: text-decoration-color 150ms ease, color 150ms ease;
+  }
+  .links a:hover span { color: var(--accent); text-decoration-color: var(--accent); }
+  .links a:hover svg { color: var(--accent); }
+  .links a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    .links svg, .links span { transition: none; }
+  }
+  .epigraph {
+    margin: 4.5rem 0 0;
+    padding: 0;
+    border: 0;
+    max-width: 26rem;
+  }
+  .epigraph p {
+    font-style: italic;
+    margin: 0 0 0.5rem;
+  }
+  .epigraph cite {
+    display: block;
+    font-style: normal;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .epigraph cite em { font-style: italic; }
+  @media (max-width: 480px) {
+    body { font-size: 18px; }
+    h1 .formerly { display: block; margin-top: 0.2rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <main>
+  <section id="home">
+    <h1>Husam <button class="nm" type="button" data-note="n-sokar" aria-controls="n-sokar" aria-expanded="false">Sokar</button> <span class="formerly">(formerly <button class="nm" type="button" data-note="n-ramadan" aria-controls="n-ramadan" aria-expanded="false">Ramadan</button>)</span></h1>
+    <div class="note name" id="n-ramadan">
+      <p>Ramadan was my late grandfather's name. I went by it as a tribute to him.</p>
+    </div>
+    <div class="note name" id="n-sokar">
+      <p>Sokar is the name of our oldest known ancestor. It's also the Arabic word for sugar, so I think of it as a tribute to labor.</p>
+    </div>
+    <p>I'd like to pre-emptively warn you about the annoyingly consistent and consistently annoying "two-isms" I use, <button class="nm" type="button" data-note="n-snicket" aria-controls="n-snicket" aria-expanded="false">a word which here means</button> breaking an idea into two for ease of understanding and for further, often forced, insight (much like I did just there!).</p>
+    <div class="note" id="n-snicket">
+      <p><em>A Series of Unfortunate Events</em> by Lemony Snicket, both the books and the TV show, was a favorite of mine growing up.</p>
+    </div>
+    <p>I have two worldviews that draw on, respectively, the absurdity of existence and the capability of man.</p>
+    <p class="wv">My <strong>first worldview</strong> concerns the unseriousness and fleeting nature of life.</p>
+    <p>My name will, more likely than not, <button class="nm" type="button" data-note="n-twice" aria-controls="n-twice" aria-expanded="false">never be mentioned again</button> after the year 2257 (a mostly random guesstimate: 250 years after my birth year). My life is, in this context, nothing more than a conscious experience of 70ish years (if I'm lucky). In an effort to maximize the value of that experience, I live by a vision I'd describe as <button class="nm" type="button" data-note="n-ld" aria-controls="n-ld" aria-expanded="false">act-based utilitarian</button> hedonism. Put simply, my goals are twofold: have as many positive experiences as <em>humanely</em> possible, and act as altruistically as <em>inhumanely</em> possible.</p>
+    <div class="note" id="n-twice">
+      <p>Line 14, “Glorious,” Macklemore.</p>
+    </div>
+    <div class="note" id="n-ld">
+      <p>My short-lived career as a Lincoln-Douglas debater rears its ugly head.</p>
+    </div>
+    <p>These two seem, instinctively, to conflict: how can a purely pleasure-seeking framework conclude that altruism is ideal? My answer is threefold. Altruism yields an immediate feel-good-ness that counts toward the pleasure of the self; a maximized collective feel-good-ness beats the self's alone; and a life committed to a cause that serves only the self carries a sustained, deep regret. The last of these is the one that works on me.</p>
+    <p class="wv">My <strong>second worldview</strong> comes in an individual, actionable sense and a collectivist, idealistic one.</p>
+    <p>I believe, in the individual sense, that the <em>only</em> bottlenecks to impact are conviction and grit. Conviction here means never losing the belief that a) you have the capacity to achieve the goal and b) nothing could ever be enough of an excuse not to. To be uniquely capable of achieving the goal, whatever it is, you have to be willing to resurrect yourself after every inevitable failure, and to respect each one as part of the path. I also believe, in the collectivist sense, that the fruits of individual impact should be reaped for <strong>the sake of the advancement of society</strong>.</p>
+    <p>I find it incredibly disheartening to live in a world that throws away <button class="nm" type="button" data-note="n-waste" aria-controls="n-waste" aria-expanded="false">a billion meals a day</button> while <button class="nm" type="button" data-note="n-hunger" aria-controls="n-hunger" aria-expanded="false">645 million people</button> go hungry, where <button class="nm" type="button" data-note="n-wealth" aria-controls="n-wealth" aria-expanded="false">fewer than 60,000 people</button> hold three times the wealth of the poorer half of humanity, where <button class="nm" type="button" data-note="n-water" aria-controls="n-water" aria-expanded="false">2.2 billion</button> still lack safe drinking water, and where <button class="nm" type="button" data-note="n-displaced" aria-controls="n-displaced" aria-expanded="false">118 million</button> have been forced from their homes by war, when the resources to fix all of it already exist.</p>
+    <div class="note" id="n-waste">
+      <p>In 2022 the world wasted 1.05 billion tonnes of food, about a fifth of everything available to consumers, which works out to around a billion meals a day. <a href="https://news.un.org/en/story/2024/03/1148036">UNEP, Food Waste Index Report 2024.</a></p>
+    </div>
+    <div class="note" id="n-hunger">
+      <p>About 645 million people, 7.8% of the world, faced hunger in 2025. <a href="https://news.un.org/en/story/2026/07/1167987">FAO, The State of Food Security and Nutrition in the World 2026.</a></p>
+    </div>
+    <div class="note" id="n-wealth">
+      <p>Fewer than 60,000 people, roughly 0.001% of the world, hold three times the wealth of the entire bottom half of humanity. <a href="https://www.irishexaminer.com/news/arid-41757617.html">World Inequality Report 2026.</a></p>
+    </div>
+    <div class="note" id="n-water">
+      <p>As of 2022, 2.2 billion people, 27% of the world, lacked safely managed drinking water. <a href="https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/monitoring-and-evidence/wash-monitoring">WHO and UNICEF Joint Monitoring Programme.</a></p>
+    </div>
+    <div class="note" id="n-displaced">
+      <p>About 118 million people were forcibly displaced by conflict or persecution as of 2025. <a href="https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf">UNHCR, Global Trends 2025.</a></p>
+    </div>
+    <p>Those are the numbers I'd like to spend the 70ish years on. I'm currently studying <button class="nm" type="button" data-note="n-gov" aria-controls="n-gov" aria-expanded="false">government</button> at Harvard, and I'm particularly excited about govtech, <button class="nm" type="button" data-note="n-mena" aria-controls="n-mena" aria-expanded="false">MENA</button> diplomacy, the attention economy, and <button class="nm" type="button" data-note="n-coraline" aria-controls="n-coraline" aria-expanded="false">Henry Selick movies</button>.</p>
+    <div class="note" id="n-gov">
+      <p>And a myriad of other things: economics, education, etc.</p>
+    </div>
+    <div class="note" id="n-mena">
+      <p>Middle East, North Africa.</p>
+    </div>
+    <div class="note" id="n-coraline">
+      <p>The 2009 movie <em>Coraline</em> is my most rewatched of all time, at over 150 times and counting.</p>
+    </div>
+    <nav class="links" aria-label="Contact">
+      <a href="mailto:hramadan@college.harvard.edu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg><span>Email</span></a>
+      <a href="https://www.linkedin.com/in/husam-ramadan-089648227/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="5.5" width="17" height="13" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="11" r="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.8 16.2c.5-1.6 1.7-2.4 3.2-2.4s2.7.8 3.2 2.4M14.5 10h3.5M14.5 13h3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>LinkedIn</span></a>
+    </nav>
+    <blockquote class="epigraph">
+      <p>Laugh, and the world laughs with you;<br>Weep, and you weep alone.</p>
+      <cite>Ella Wheeler Wilcox, “Solitude,” 1883. My favorite quote in <em>Oldboy</em>, 2003.</cite>
+    </blockquote>
+  </section>
+  </main>
+</div>
+<script>
+  (function () {
+    var buttons = Array.prototype.slice.call(document.querySelectorAll(".nm"));
+    var pinned = null;
+    var hoverTimer = null;
+    function noteFor(btn) { return document.getElementById(btn.getAttribute("data-note")); }
+    function setOpen(btn, open) {
+      btn.classList.toggle("open", open);
+      noteFor(btn).classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    function closeAll() { buttons.forEach(function (b) { setOpen(b, false); }); }
+    buttons.forEach(function (btn) {
+      btn.addEventListener("mouseenter", function () {
+        clearTimeout(hoverTimer);
+        if (pinned && pinned !== btn) return;
+        buttons.forEach(function (b) { if (b !== btn && b !== pinned) setOpen(b, false); });
+        setOpen(btn, true);
+      });
+      btn.addEventListener("mouseleave", function () {
+        if (pinned === btn) return;
+        hoverTimer = setTimeout(function () { if (pinned !== btn) setOpen(btn, false); }, 300);
+      });
+      btn.addEventListener("click", function () {
+        if (pinned === btn) { pinned = null; setOpen(btn, false); return; }
+        pinned = btn;
+        closeAll();
+        setOpen(btn, true);
+      });
+      btn.addEventListener("focus", function () { setOpen(btn, true); });
+      btn.addEventListener("blur", function () { if (pinned !== btn) setOpen(btn, false); });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { pinned = null; closeAll(); }
+    });
+  })();
+</script>
+</body>
+</html>
